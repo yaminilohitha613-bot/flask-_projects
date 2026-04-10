@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Available Courses</h2>
+
+    <ul>
+        {% for course in courses %}
+            <li>{{ course }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Register Here</h3>
+    <form action="/register" method="POST">
+        Name: <input type="text" name="name"><br><br>
+
+        Course:
+        <select name="course">
+            {% for course in courses %}
+                <option value="{{ course }}">{{ course }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>

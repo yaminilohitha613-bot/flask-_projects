@@ -1,0 +1,81 @@
+/* Background with gradient */
+*body {
+    font-family: Arial, sans-serif;
+    background-color: blue;
+    text-align: center;
+    color: blue;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+/* Buttons / Links */
+a {
+    text-decoration: none;
+    color: blue;
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: linear-gradient(to right, #43cea2, #185a9d);
+}
+
+/* Course List Cards */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: blue;
+    color: #333;
+    margin: 10px auto;
+    padding: 15px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Form Styling */
+form {
+    margin-top: 20px;
+    background: blue;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Input Fields */
+input, select {
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 200px;
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: blue;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(to right, #f7971e, #ffd200);
+}
+
+/* Success Message */
+p {
+    font-size: 18px;
+}
