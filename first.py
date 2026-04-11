@@ -7,13 +7,13 @@ app = Flask(__name__)
 def home():
     return render_template('index.html')
 
-# Courses page
+
 @app.route('/courses')
 def courses():
     course_list = ["Python", "Java", "Web Development", "Data Science"]
     return render_template('courses.html', courses=course_list)
 
-# Registration form submit
+
 @app.route('/register', methods=['POST'])
 def register():
     name = request.form['name']
